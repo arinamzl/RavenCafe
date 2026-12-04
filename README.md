@@ -10,7 +10,7 @@ RavenCafe allows customers to explore different menu categories, add products to
 
 Homepage
 
-"Homepage" (screenshots/homepage.png)
+1[Homepage](screenshots/Homepage.png)
 
 Menu
 
