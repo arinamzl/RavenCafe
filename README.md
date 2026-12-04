@@ -58,25 +58,25 @@ RavenCafe includes a Django admin panel for managing the café's data and orders
 
 Admin Dashboard
 
-"Admin Dashboard" (screenshots/admin-dashboard.png)
+![Admin Dashboard](screenshots/admin-dashboard.png)
 
 Product Management
 
 Add, edit, and manage products, including their names, descriptions, prices, images, categories, and availability.
 
-"Product Management" (screenshots/admin-products.png)
+![Product Management](screenshots/admin-products.png)
 
 Category Management
 
 Create and manage menu categories.
 
-"Category Management" (screenshots/admin-categories.png)
+![Category Management](screenshots/admin-categories.png)
 
 Order Management
 
 View and manage customer orders through the admin panel.
 
-"Order Management" (screenshots/admin-orders.png)
+![Order Management](screenshots/admin-orders.png)
 
 ---
 
