@@ -106,36 +106,6 @@ View and manage customer orders through the admin panel.
 
 ---
 
-📂 Project Structure
-
-RavenCafe/
-│
-├── RavenCafe/
-│   ├── settings.py
-│   ├── urls.py
-│   ├── templates/
-│   └── static/
-│
-├── Products/
-│   ├── models.py
-│   ├── views.py
-│   ├── urls.py
-│   └── admin.py
-│
-├── Orders/
-│   ├── models.py
-│   ├── views.py
-│   ├── urls.py
-│   └── admin.py
-│
-├── screenshots/
-│
-├── manage.py
-├── requirements.txt
-└── README.md
-
----
-
 🚀 Installation and Setup
 
 Follow these steps to run RavenCafe locally.
