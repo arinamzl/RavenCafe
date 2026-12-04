@@ -10,7 +10,7 @@ RavenCafe allows customers to explore different menu categories, add products to
 
 Homepage
 
-1[Homepage](screenshots/Homepage.png)
+![Homepage](screenshots/Homepage.png)
 
 Menu
 
@@ -18,37 +18,37 @@ RavenCafe offers three main menu sections:
 
 Desserts
 
-"Desserts Menu" (screenshots/menu-1.png)
+![Desserts Menu](screenshots/menu-1.png)
 
 Cold Drinks
 
-"Cold Drinks Menu" (screenshots/menu-2.png)
+![Cold Drinks Menu](screenshots/menu-2.png)
 
 Hot Drinks
 
-"Hot Drinks Menu" (screenshots/menu-3.png)
+![Hot Drinks Menu](screenshots/menu-3.png)
 
 Shopping Cart
 
 Customers can review their selected products, adjust quantities, and view the total price before checkout.
 
-"Shopping Cart" (screenshots/cart.png)
+![Shopping Cart](screenshots/cart.png)
 
 Checkout
 
 Customers can enter their contact information and choose a preferred pickup time.
 
-"Checkout" (screenshots/checkout.png)
+![Checkout](screenshots/checkout.png)
 
 Disclaimer
 
-"Disclaimer" (screenshots/disclaimer.png)
+![Disclaimer](screenshots/disclaimer.png)
 
 Order Confirmation
 
 A confirmation page is displayed after a successful order placement.
 
-"Order Confirmation" (screenshots/order-confirmation.png)
+![Order Confirmation](screenshots/order-confirmation.png)
 
 ---
 
